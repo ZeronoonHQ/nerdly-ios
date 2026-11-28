@@ -1,0 +1,29 @@
+# Keys, backend URLs and signing team (copy Secrets.example.xcconfig)
+Secrets.xcconfig
+
+# Xcode user state and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Signing material and Firebase/Google config
+*.p8
+*.p12
+*.pem
+*.cer
+*.mobileprovision
+GoogleService-Info.plist
+
+# Env files and OS junk
+.env
+.env.*
+.DS_Store
+
+# Local data (e.g. database dumps with real user data) and tooling
+backup/
+.context/
+.claude/

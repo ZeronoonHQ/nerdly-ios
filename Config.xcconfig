@@ -1,0 +1,6 @@
+// Project-wide build settings (set as the base configuration of the Nerdly project).
+// Keys, backend URLs and the signing team live in Secrets.xcconfig, which is gitignored:
+//   cp Secrets.example.xcconfig Secrets.xcconfig
+// The values reach the app through Nerdly/Info.plist ($(SUPABASE_URL) etc.) and are read by AppConfig.
+
+#include? "Secrets.xcconfig"
